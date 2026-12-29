@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi, I'm Ryan 👋
 
-<!--
-**Ryan8766/Ryan8766** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a first-year engineering student at Queen's University, planning to major in Engineering Physics (Electrical). I'm interested in circuits, electronics, and programming!
 
-Here are some ideas to get you started:
+### Currently
+- Learning SolidWorks, Ansys, and Python
+- Building a Mars Exploration Rover (team project)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+- **Kidney Dialysis Prototype** (team project): Led mechatronic integration, programmed the OLED display and built its mount, and reduced part volumes by 10% across the team's CAD models in Fusion 360
+
+### Contact
+- Email: ryan.asano@gmail.com
+- LinkedIn: linkedin.com/in/ryan-asano-7365aa2b8
